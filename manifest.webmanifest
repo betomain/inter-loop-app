@@ -1,0 +1,11 @@
+{
+  "name": "Inter",
+  "short_name": "Inter",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1A191C",
+  "icons": [
+    {"src": "icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"},
+    {"src": "icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "maskable"}
+  ]
+}
